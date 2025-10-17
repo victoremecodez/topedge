@@ -1,0 +1,221 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 13 Oct 2025 18:47:45 at https://westenddiamond.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://westenddiamond.com/ -O1 "C:\Users\victor eme\Desktop\topedgesitenew" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:50:12	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-content/plugins/advanced-popups/public/css/advanced-popups-public.css?ver=1.2.1 (from https://westenddiamond.com/)
+18:50:26	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-content/themes/fabrica/skins/default/css/__custom.css (from https://westenddiamond.com/)
+18:50:39	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1 (from https://westenddiamond.com/)
+18:50:39	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/ (from https://westenddiamond.com/)
+18:50:39	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/wp/v2/pages/1492 (from https://westenddiamond.com/)
+18:50:40	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/06/cropped-WEDEL-logo-Westend-Diamond-Symbol-Only-32x32.png (from https://westenddiamond.com/)
+18:50:40	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/06/cropped-WEDEL-logo-Westend-Diamond-Symbol-Only-192x192.png (from https://westenddiamond.com/)
+18:50:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/06/cropped-WEDEL-logo-Westend-Diamond-Symbol-Only-180x180.png (from https://westenddiamond.com/)
+18:52:00	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/05/westend_diamond_logo-white_wedel.png (from https://westenddiamond.com/)
+18:52:00	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/05/cropped-westend-diamond-logo-1-2.png (from https://westenddiamond.com/)
+18:52:37	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-3-copyright-120x120.jpg (from https://westenddiamond.com/)
+18:52:37	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-5-copyright-120x120.jpg (from https://westenddiamond.com/)
+18:52:37	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-4-copyright-120x120.jpg (from https://westenddiamond.com/)
+18:54:17	Error: 	"Bad Request" (400) at link https://westenddiamond.com/wp-admin/admin-ajax.php (from https://westenddiamond.com/)
+18:54:17	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-content/plugins/trx_addons/js/tweenmax/GSAP/3.12.2/gsap.min.js (from https://westenddiamond.com/)
+18:54:27	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/ (from https://westenddiamond.com/)
+18:54:27	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/wp/v2/pages/1492 (from https://westenddiamond.com/)
+18:54:27	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-10-copyright.jpg (from https://westenddiamond.com/about-us/)
+18:54:28	Warning: 	Moved Permanently for https://westenddiamond.com/?p=621
+18:54:28	Warning: 	File has moved from https://westenddiamond.com/?p=621 to https://westenddiamond.com/about-us/
+18:54:50	Warning: 	Moved Permanently for https://westenddiamond.com/?p=837
+18:54:50	Warning: 	File has moved from https://westenddiamond.com/?p=837 to https://westenddiamond.com/our-services/
+18:55:11	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6572
+18:55:11	Warning: 	File has moved from https://westenddiamond.com/?p=6572 to https://westenddiamond.com/wedel-news/
+18:55:40	Warning: 	Moved Permanently for https://westenddiamond.com/?p=713
+18:55:40	Warning: 	File has moved from https://westenddiamond.com/?p=713 to https://westenddiamond.com/contacts/
+18:55:40	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6822
+18:55:40	Warning: 	File has moved from https://westenddiamond.com/?p=6822 to https://westenddiamond.com/quality-policy-statement/
+18:55:40	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6830
+18:55:40	Warning: 	File has moved from https://westenddiamond.com/?p=6830 to https://westenddiamond.com/qhse-policy/
+18:55:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6627
+18:55:41	Warning: 	File has moved from https://westenddiamond.com/?p=6627 to https://westenddiamond.com/services/well-control-equipment-and-well-control-systems-maintenance-2/
+18:55:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=7052
+18:55:41	Warning: 	File has moved from https://westenddiamond.com/?p=7052 to https://westenddiamond.com/services/welding-and-fabrication-services/
+18:55:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6979
+18:55:41	Warning: 	File has moved from https://westenddiamond.com/?p=6979 to https://westenddiamond.com/services/asset-integrity-and-management/
+18:55:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6642
+18:55:41	Warning: 	File has moved from https://westenddiamond.com/?p=6642 to https://westenddiamond.com/services/lifting-ndt-octg-inspections-management/
+18:55:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3159
+18:55:41	Warning: 	File has moved from https://westenddiamond.com/?p=3159 to https://westenddiamond.com/portfolio/rig-acceptance-services-testing-and-condition-survey/
+18:56:05	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-7-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:05	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-8-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:05	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-9-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:05	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-27-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:10	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-26-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:14	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-25-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:17	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-24-copyright.jpg (from https://westenddiamond.com/portfolio_group/production/)
+18:56:20	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3158
+18:56:20	Warning: 	File has moved from https://westenddiamond.com/?p=3158 to https://westenddiamond.com/portfolio/steel-processing/
+18:56:20	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-16-copyright-1024x764.jpg (from https://westenddiamond.com/portfolio/steel-processing/)
+18:56:20	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-15-copyright-1024x764.jpg (from https://westenddiamond.com/portfolio/steel-processing/)
+18:56:21	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-14-copyright-1024x764.jpg (from https://westenddiamond.com/portfolio/steel-processing/)
+18:56:25	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3157
+18:56:25	Warning: 	File has moved from https://westenddiamond.com/?p=3157 to https://westenddiamond.com/portfolio/steel-profiles/
+18:56:25	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/?p=947 (from https://westenddiamond.com/portfolio/transportation/)
+18:56:25	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwestenddiamond.com%2Fportfolio%2Ftransportation%2F (from https://westenddiamond.com/portfolio/transportation/)
+18:56:31	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6992
+18:56:31	Warning: 	File has moved from https://westenddiamond.com/?p=6992 to https://westenddiamond.com/westend-diamonds-role-and-impact-at-global-energy-show-canada-2025/
+18:56:31	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwestenddiamond.com%2Fwestend-diamonds-role-and-impact-at-global-energy-show-canada-2025%2F (from https://westenddiamond.com/westend-diamonds-role-and-impact-at-global-energy-show-canada-2025/)
+18:56:31	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/01/logo-inverse.png (from https://westenddiamond.com/westend-diamonds-role-and-impact-at-global-energy-show-canada-2025/)
+18:56:31	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6843
+18:56:31	Warning: 	File has moved from https://westenddiamond.com/?p=6843 to https://westenddiamond.com/national-association-of-petroleum-explorationists-pti-student-chapter-visits-westend-diamond-energy-limited/
+18:56:31	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6754
+18:56:31	Warning: 	File has moved from https://westenddiamond.com/?p=6754 to https://westenddiamond.com/iwcf-training/
+18:56:31	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6744
+18:56:31	Warning: 	File has moved from https://westenddiamond.com/?p=6744 to https://westenddiamond.com/well-control-training/
+18:56:31	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/wp/v2/categories/1 (from https://westenddiamond.com/category/uncategorized/)
+18:56:32	Warning: 	Moved Permanently for https://westenddiamond.com/?p=999
+18:56:32	Warning: 	File has moved from https://westenddiamond.com/?p=999 to https://westenddiamond.com/privacy-policy/
+18:56:32	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwestenddiamond.com%2Fprivacy-policy%2F (from https://westenddiamond.com/privacy-policy/)
+18:56:32	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-content/plugins/advanced-popups/fonts/advanced-popups-icons.ttf (from https://westenddiamond.com/wp-content/plugins/advanced-popups/public/css/advanced-popups-public.css?ver=1.2.1)
+18:56:33	Error: 	"No data (connection closed)" (-4) after 2 retries at link https://westenddiamond.com/wp-json/ (from https://westenddiamond.com/)
+18:56:33	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6688
+18:56:33	Warning: 	File has moved from https://westenddiamond.com/?p=6688 to https://westenddiamond.com/team/nkechinyere-udo-awa/
+18:56:33	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3738
+18:56:33	Warning: 	File has moved from https://westenddiamond.com/?p=3738 to https://westenddiamond.com/team/somtochukwu-orazulike/
+18:56:34	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6683
+18:56:34	Warning: 	File has moved from https://westenddiamond.com/?p=6683 to https://westenddiamond.com/team/amba-adolphus-abere/
+18:56:34	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6676
+18:56:34	Warning: 	File has moved from https://westenddiamond.com/?p=6676 to https://westenddiamond.com/team/eshimokhai-marvellous/
+18:56:35	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-content/uploads/2023/02/image7.png (from https://westenddiamond.com/team/eshimokhai-marvellous/)
+18:56:36	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6686
+18:56:36	Warning: 	File has moved from https://westenddiamond.com/?p=6686 to https://westenddiamond.com/team/charles-ekpetorson/
+18:56:36	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6644
+18:56:36	Warning: 	File has moved from https://westenddiamond.com/?p=6644 to https://westenddiamond.com/services/project-management/
+18:56:36	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6626
+18:56:36	Warning: 	File has moved from https://westenddiamond.com/?p=6626 to https://westenddiamond.com/services/instrument-calibration-and-pressure-testing-services/
+18:56:36	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6526
+18:56:36	Warning: 	File has moved from https://westenddiamond.com/?p=6526 to https://westenddiamond.com/services/training-manpower-supply/
+18:56:36	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6975
+18:56:36	Warning: 	File has moved from https://westenddiamond.com/?p=6975 to https://westenddiamond.com/services/training-manpower-supply-2/
+18:56:36	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/?p=6743 (from https://westenddiamond.com/drilling-course/)
+18:56:36	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwestenddiamond.com%2Fdrilling-course%2F (from https://westenddiamond.com/drilling-course/)
+18:56:37	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6559
+18:56:37	Warning: 	File has moved from https://westenddiamond.com/?p=6559 to https://westenddiamond.com/seplat-energy-vendors-forum/
+18:56:37	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3415
+18:56:37	Warning: 	File has moved from https://westenddiamond.com/?p=3415 to https://westenddiamond.com/nog-exhibition-2023/
+18:56:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6554
+18:56:41	Warning: 	File has moved from https://westenddiamond.com/?p=6554 to https://westenddiamond.com/nigerian-oil-and-gas-opportunity-fair-2023/
+18:56:41	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/wp/v2/posts/6562 (from https://westenddiamond.com/rig-inspection-and-condition-survey/)
+18:56:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6562
+18:56:41	Warning: 	File has moved from https://westenddiamond.com/?p=6562 to https://westenddiamond.com/rig-inspection-and-condition-survey/
+18:56:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4714
+18:56:41	Warning: 	File has moved from https://westenddiamond.com/?p=4714 to https://westenddiamond.com/portfolio/heavy-factory/
+18:56:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-95-copyright.jpg (from https://westenddiamond.com/portfolio/heavy-factory/)
+18:56:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-113-copyright.jpg (from https://westenddiamond.com/portfolio/heavy-factory/)
+18:56:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-87-copyright.jpg (from https://westenddiamond.com/portfolio/heavy-factory/)
+18:56:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-68-copyright.jpg (from https://westenddiamond.com/portfolio/heavy-factory/)
+18:56:45	Warning: 	Moved Permanently for https://westenddiamond.com/?p=938
+18:56:45	Warning: 	File has moved from https://westenddiamond.com/?p=938 to https://westenddiamond.com/portfolio/pumping-unit/
+18:56:49	Warning: 	Moved Permanently for https://westenddiamond.com/?p=937
+18:56:49	Warning: 	File has moved from https://westenddiamond.com/?p=937 to https://westenddiamond.com/portfolio/tanker/
+18:56:49	Warning: 	Moved Permanently for https://westenddiamond.com/?p=935
+18:56:49	Warning: 	File has moved from https://westenddiamond.com/?p=935 to https://westenddiamond.com/portfolio/offshore-platform/
+18:56:49	Warning: 	Moved Permanently for https://westenddiamond.com/?p=907
+18:56:49	Warning: 	File has moved from https://westenddiamond.com/?p=907 to https://westenddiamond.com/portfolio/oil-refinery/
+18:56:57	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3347
+18:56:57	Warning: 	File has moved from https://westenddiamond.com/?p=3347 to https://westenddiamond.com/portfolio/wind-energy/
+18:56:57	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwestenddiamond.com%2Fportfolio%2Fwind-energy%2F (from https://westenddiamond.com/portfolio/wind-energy/)
+18:56:57	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-52-copyright.jpg (from https://westenddiamond.com/portfolio/wind-energy/)
+18:57:01	Warning: 	Moved Permanently for https://westenddiamond.com/?p=947
+18:57:01	Warning: 	File has moved from https://westenddiamond.com/?p=947 to https://westenddiamond.com/portfolio/transportation/
+18:57:01	Warning: 	Moved Permanently for https://westenddiamond.com/?p=945
+18:57:01	Warning: 	File has moved from https://westenddiamond.com/?p=945 to https://westenddiamond.com/portfolio/ferrous-metallurgy/
+18:57:01	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-36-copyright.jpg (from https://westenddiamond.com/portfolio/ferrous-metallurgy/)
+18:57:05	Warning: 	Moved Permanently for https://westenddiamond.com/?p=6743
+18:57:05	Warning: 	File has moved from https://westenddiamond.com/?p=6743 to https://westenddiamond.com/drilling-course/
+18:57:05	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4697
+18:57:05	Warning: 	File has moved from https://westenddiamond.com/?p=4697 to https://westenddiamond.com/portfolio/terminals/
+18:57:05	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-34-copyright.jpg (from https://westenddiamond.com/portfolio/terminals/)
+18:57:08	Warning: 	Moved Permanently for https://westenddiamond.com/?p=940
+18:57:08	Warning: 	File has moved from https://westenddiamond.com/?p=940 to https://westenddiamond.com/portfolio/hot-forging/
+18:57:08	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-39-copyright.jpg (from https://westenddiamond.com/portfolio/hot-forging/)
+18:57:11	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4677
+18:57:11	Warning: 	File has moved from https://westenddiamond.com/?p=4677 to https://westenddiamond.com/portfolio/professionals/
+18:57:11	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-15-copyright.jpg (from https://westenddiamond.com/portfolio/professionals/)
+18:57:11	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-44-copyright-1024x792.jpg (from https://westenddiamond.com/portfolio/professionals/)
+18:57:11	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-115-copyright-1024x792.jpg (from https://westenddiamond.com/portfolio/professionals/)
+18:57:11	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3349
+18:57:11	Warning: 	File has moved from https://westenddiamond.com/?p=3349 to https://westenddiamond.com/portfolio/installation/
+18:57:11	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-53-copyright.jpg (from https://westenddiamond.com/portfolio/installation/)
+18:57:17	Warning: 	Moved Permanently for https://westenddiamond.com/?p=944
+18:57:17	Warning: 	File has moved from https://westenddiamond.com/?p=944 to https://westenddiamond.com/portfolio/wire-rod/
+18:57:17	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-37-copyright.jpg (from https://westenddiamond.com/portfolio/wire-rod/)
+18:57:17	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4696
+18:57:17	Warning: 	File has moved from https://westenddiamond.com/?p=4696 to https://westenddiamond.com/portfolio/platform/
+18:57:17	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/01/image-20-copyright.jpg (from https://westenddiamond.com/portfolio/platform/)
+18:57:22	Warning: 	Moved Permanently for https://westenddiamond.com/?p=942
+18:57:22	Warning: 	File has moved from https://westenddiamond.com/?p=942 to https://westenddiamond.com/portfolio/propeller/
+18:57:22	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-38-copyright.jpg (from https://westenddiamond.com/portfolio/propeller/)
+18:57:22	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3351
+18:57:22	Warning: 	File has moved from https://westenddiamond.com/?p=3351 to https://westenddiamond.com/portfolio/windmill/
+18:57:22	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-54-copyright.jpg (from https://westenddiamond.com/portfolio/windmill/)
+18:57:22	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/09/image-26-copyright-1024x954.jpg (from https://westenddiamond.com/portfolio/windmill/)
+18:57:25	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4695
+18:57:25	Warning: 	File has moved from https://westenddiamond.com/?p=4695 to https://westenddiamond.com/portfolio/fuel-gas/
+18:57:25	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-11-copyright.jpg (from https://westenddiamond.com/portfolio/fuel-gas/)
+18:57:28	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3353
+18:57:28	Warning: 	File has moved from https://westenddiamond.com/?p=3353 to https://westenddiamond.com/portfolio/home-solar-panels/
+18:57:28	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-55-copyright.jpg (from https://westenddiamond.com/portfolio/home-solar-panels/)
+18:57:31	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4686
+18:57:31	Warning: 	File has moved from https://westenddiamond.com/?p=4686 to https://westenddiamond.com/portfolio/handling/
+18:57:34	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3369
+18:57:34	Warning: 	File has moved from https://westenddiamond.com/?p=3369 to https://westenddiamond.com/portfolio/soft-bed/
+18:57:34	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-58-copyright.jpg (from https://westenddiamond.com/portfolio/soft-bed/)
+18:57:38	Warning: 	Moved Permanently for https://westenddiamond.com/?p=4682
+18:57:38	Warning: 	File has moved from https://westenddiamond.com/?p=4682 to https://westenddiamond.com/portfolio/mechanical-plant/
+18:57:38	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-88-copyright.jpg (from https://westenddiamond.com/portfolio/mechanical-plant/)
+18:57:41	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3372
+18:57:41	Warning: 	File has moved from https://westenddiamond.com/?p=3372 to https://westenddiamond.com/portfolio/scandinavian-shelf/
+18:57:41	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-59-copyright.jpg (from https://westenddiamond.com/portfolio/scandinavian-shelf/)
+18:57:44	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3811
+18:57:44	Warning: 	File has moved from https://westenddiamond.com/?p=3811 to https://westenddiamond.com/portfolio/station/
+18:57:44	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2022/06/image-44-copyright.jpg (from https://westenddiamond.com/portfolio/station/)
+18:57:47	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3373
+18:57:47	Warning: 	File has moved from https://westenddiamond.com/?p=3373 to https://westenddiamond.com/portfolio/vintage-chair/
+18:57:47	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-60-copyright.jpg (from https://westenddiamond.com/portfolio/vintage-chair/)
+18:57:51	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3485
+18:57:51	Warning: 	File has moved from https://westenddiamond.com/?p=3485 to https://westenddiamond.com/portfolio/skyscrapers/
+18:57:51	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-96-copyright.jpg (from https://westenddiamond.com/portfolio/skyscrapers/)
+18:57:54	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3374
+18:57:54	Warning: 	File has moved from https://westenddiamond.com/?p=3374 to https://westenddiamond.com/portfolio/nightstand/
+18:57:54	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-61-copyright.jpg (from https://westenddiamond.com/portfolio/nightstand/)
+18:57:57	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3484
+18:57:57	Warning: 	File has moved from https://westenddiamond.com/?p=3484 to https://westenddiamond.com/portfolio/tunnel/
+18:57:57	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-98-copyright.jpg (from https://westenddiamond.com/portfolio/tunnel/)
+18:58:01	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3375
+18:58:01	Warning: 	File has moved from https://westenddiamond.com/?p=3375 to https://westenddiamond.com/portfolio/living-room-set/
+18:58:01	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-62-copyright.jpg (from https://westenddiamond.com/portfolio/living-room-set/)
+18:58:07	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3483
+18:58:07	Warning: 	File has moved from https://westenddiamond.com/?p=3483 to https://westenddiamond.com/portfolio/facade/
+18:58:07	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-99-copyright.jpg (from https://westenddiamond.com/portfolio/facade/)
+18:58:13	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3432
+18:58:13	Warning: 	File has moved from https://westenddiamond.com/?p=3432 to https://westenddiamond.com/portfolio/perfect-rivets/
+18:58:13	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-75-copyright.jpg (from https://westenddiamond.com/portfolio/perfect-rivets/)
+18:58:18	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/wp-json/wp/v2/cpt_portfolio/3482 (from https://westenddiamond.com/portfolio/apartments/)
+18:58:18	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3482
+18:58:18	Warning: 	File has moved from https://westenddiamond.com/?p=3482 to https://westenddiamond.com/portfolio/apartments/
+18:58:18	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-97-copyright.jpg (from https://westenddiamond.com/portfolio/apartments/)
+18:58:18	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/portfolio/linen-fabric/ (from https://westenddiamond.com/portfolio/apartments/)
+18:58:18	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3433
+18:58:18	Warning: 	File has moved from https://westenddiamond.com/?p=3433 to https://westenddiamond.com/portfolio/color-swatches/
+18:58:18	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-76-copyright.jpg (from https://westenddiamond.com/portfolio/color-swatches/)
+18:58:23	Warning: 	Retry after error -4 (No data (connection closed)) at link https://westenddiamond.com/portfolio/linen-fabric/ (from https://westenddiamond.com/portfolio/apartments/)
+18:58:23	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3434
+18:58:23	Warning: 	File has moved from https://westenddiamond.com/?p=3434 to https://westenddiamond.com/portfolio/dressmaking/
+18:58:23	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-77-copyright.jpg (from https://westenddiamond.com/portfolio/dressmaking/)
+18:58:28	Warning: 	Moved Permanently for https://westenddiamond.com/?p=3435
+18:58:28	Warning: 	File has moved from https://westenddiamond.com/?p=3435 to https://westenddiamond.com/portfolio/linen-fabric/
+18:58:28	Error: 	"Not Found" (404) at link https://westenddiamond.com/wp-content/uploads/2023/02/image-78-copyright.jpg (from https://westenddiamond.com/portfolio/linen-fabric/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 10 minutes 43 seconds : 796 links scanned, 651 files written (66059590 bytes overall) [46128796 bytes received at 71739 bytes/sec], 37483891 bytes transferred using HTTP compression in 305 files, ratio 16%, 5.8 requests per connection
+(56 errors, 154 warnings, 0 messages)
